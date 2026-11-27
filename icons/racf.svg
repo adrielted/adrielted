@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 256 256">
+  <rect width="256" height="256" rx="60" fill="#242938"/>
+  <path d="M128,40 L202,66 L202,122 C202,172 170,202 128,220 C86,202 54,172 54,122 L54,66 Z" fill="#0D1117" stroke="#00FF41" stroke-width="10" stroke-linejoin="round"/>
+  <text x="128" y="138" font-family="Helvetica, Arial, sans-serif" font-size="42" fill="#00FF41" text-anchor="middle">RACF</text>
+</svg>

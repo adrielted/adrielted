@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 256 256">
+  <rect width="256" height="256" rx="60" fill="#FFFFFF"/>
+  <path d="M119.6,32.4 A96,96 0 0,0 119.6,223.6" fill="none" stroke="#2F6DB5" stroke-width="10" stroke-linecap="round"/>
+  <path d="M183.2,72.8 A78,78 0 1,0 101.3,201.3" fill="none" stroke="#5B9BD5" stroke-width="10" stroke-linecap="round"/>
+  <text x="132" y="153" font-family="Georgia, 'Times New Roman', serif" font-size="70" font-weight="bold" fill="#1B3A5C" text-anchor="middle">CIS</text>
+</svg>

@@ -12,16 +12,10 @@ and I use this GitHub to build hands-on projects in those areas.
 ### Skills
 
 #### Professional experience
-<img src="https://skillicons.dev/icons?i=ansible" alt="Ansible">
-
-<img src="https://img.shields.io/badge/RACF-555555?style=for-the-badge" alt="RACF"> <img src="https://img.shields.io/badge/zSecure-555555?style=for-the-badge" alt="zSecure"> <img src="https://img.shields.io/badge/z%2FOS-555555?style=for-the-badge" alt="z/OS"> <img src="https://img.shields.io/badge/z%2FVM-555555?style=for-the-badge" alt="z/VM"> <img src="https://img.shields.io/badge/SMF-555555?style=for-the-badge" alt="SMF">
+<img src="icons/servicenow.svg" alt="ServiceNow" title="ServiceNow"> <img src="icons/ansible.svg" alt="Ansible" title="Ansible"> <img src="icons/zos.svg" alt="z/OS" title="z/OS"> <img src="icons/zvm.svg" alt="z/VM" title="z/VM"> <img src="icons/smf.svg" alt="SMF" title="SMF"> <img src="icons/racf.svg" alt="RACF" title="RACF"> <img src="icons/zsecure.svg" alt="zSecure" title="zSecure">
 
 #### Built in my projects
-<img src="https://skillicons.dev/icons?i=python" alt="Python"> <img src="https://skillicons.dev/icons?i=git" alt="Git"> <img src="https://skillicons.dev/icons?i=github" alt="Github"> <img src="https://skillicons.dev/icons?i=bash" alt="Bash"> <img src="https://skillicons.dev/icons?i=linux" alt="Linux"> <img src="https://skillicons.dev/icons?i=aws" alt="AWS">
-
-<img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge" alt="Tableau"> <img src="https://img.shields.io/badge/CIS_Benchmarks-1F4E79?style=for-the-badge" alt="CIS Benchmarks">
+<img src="https://skillicons.dev/icons?i=python" alt="Python"> <img src="https://skillicons.dev/icons?i=git" alt="Git"> <img src="https://skillicons.dev/icons?i=github" alt="Github"> <img src="https://skillicons.dev/icons?i=bash" alt="Bash"> <img src="https://skillicons.dev/icons?i=aws" alt="AWS"> <img src="icons/linux.svg" alt="Linux" title="Linux"> <img src="icons/tableau.svg" alt="Tableau" title="Tableau"> <img src="icons/cis.svg" alt="CIS Benchmarks" title="CIS Benchmarks">
 
 #### Currently working with
-<img src="https://skillicons.dev/icons?i=elasticsearch" alt="ElasticSearch">
-
-<img src="https://img.shields.io/badge/Kibana-005571?style=for-the-badge&logo=kibana&logoColor=white" alt="Kibana"> <img src="https://img.shields.io/badge/MITRE_ATT%26CK-C8102E?style=for-the-badge" alt="MITRE ATT&CK">
+<img src="https://skillicons.dev/icons?i=elasticsearch" alt="ElasticSearch"> <img src="icons/kibana.svg" alt="Kibana" title="Kibana"> <img src="icons/mitre.svg" alt="MITRE ATT&CK" title="MITRE ATT&CK">
