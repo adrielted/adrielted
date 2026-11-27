@@ -11,6 +11,8 @@ and I use this GitHub to build hands-on projects in those areas.
 
 ### Skills
 
+<a href="https://coursera.org/share/990ab353cf1e86abbdcaa1c23716e0d8"><img align="right" src="images/google-cybersecurity-badge.png" alt="Google Cybersecurity Certificate" title="Google Cybersecurity Certificate" width="220"></a>
+
 #### Professional experience
 <img src="icons/servicenow.svg" alt="ServiceNow" title="ServiceNow"> <img src="icons/ansible.svg" alt="Ansible" title="Ansible"> <img src="icons/zos.svg" alt="z/OS" title="z/OS"> <img src="icons/zvm.svg" alt="z/VM" title="z/VM"> <img src="icons/smf.svg" alt="SMF" title="SMF"> <img src="icons/racf.svg" alt="RACF" title="RACF"> <img src="icons/zsecure.svg" alt="zSecure" title="zSecure">
 
@@ -19,3 +21,18 @@ and I use this GitHub to build hands-on projects in those areas.
 
 #### Currently working with
 <img src="https://skillicons.dev/icons?i=elasticsearch" alt="ElasticSearch"> <img src="icons/kibana.svg" alt="Kibana" title="Kibana"> <img src="icons/mitre.svg" alt="MITRE ATT&CK" title="MITRE ATT&CK">
+
+### Certifications
+
+- **Google Cybersecurity Certificate** · Google (Coursera)
+- **Certificate IV in Cyber Security ([22603VIC](https://training.gov.au/training/details/22603VIC))** · Australian Pacific College, Melbourne
+
+##
+
+<div align="center">
+<h4>Let's connect</h4>
+<a href="https://www.linkedin.com/in/SEU_USUARIO/"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="mailto:SEU_EMAIL"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
+</div>
+
+
